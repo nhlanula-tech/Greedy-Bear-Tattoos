@@ -1,2 +1,2 @@
-# Greedy-Bear-Tattoos
+# Greedy Bear Tattoos
 Tattoo shop
